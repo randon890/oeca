@@ -24,6 +24,7 @@ print(word)
 translator = Translator()
 translated = translator.translate(word, dest="en")
 translate = translated.text
+
 print("Говори...")
 duration = 5
 sample_rate = 44100
